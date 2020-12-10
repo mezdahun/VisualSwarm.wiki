@@ -16,7 +16,7 @@ The following elements are necessary to set up the Hardwares for the project:
   * _(Recommended) Case for the pi to minimize amortization_
   * _(Recommended) Heat absorbers to avoid CPU underclocking_
 * **Optics related**
-  * Kogeto dot(TM) 360 degree conical lense system for Iphone (should be decomposed)
+  * Kogeto dot(TM) 360 degree lense system for Iphone (should be extracted from the case)
 * **Thymio Robot**
   * Thymio 2 educational robot
 * **Other tools**
@@ -28,7 +28,7 @@ In the following section you can find important sources to set up every piece of
 ### Raspberry Pi
 1. To set up your pi, follow the [official step-by-step guide](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up) of Raspberry Pi
 2. To set up the camera module and validate it with simple terminal commands, follow [this video.](https://www.youtube.com/watch?v=T8T6S5eFpqE&feature=emb_logo&ab_channel=TheRaspberryPiGuy)
-3. To attach the Conical lense system to the camera module first extract the conical lense system from the encapsulating Iphone frame with e.g.: a dental drill or a precision saw.
+3. To attach the 360° lense system to the camera module first extract the lense system from the encapsulating Iphone frame with e.g.: a dental drill or a precision saw.
 
 ### Thymio
 Lorem Ipsum...
