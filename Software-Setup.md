@@ -26,11 +26,20 @@ sudo update-alternatives --install /usr/bin/python3 python /usr/local/bin/python
 sudo pip3 install pipenv tox
 ```
 
-3. As python-opencv fails to install on raspberries when using pip this dependency needs to be installed manually with
+3. As python-opencv fails to install on raspberries when using pip and python 3.7+ this dependency needs to be installed manually with
 ```bash
 sudo apt install python3-opencv
 ```
-
+3.b As we could not use pip to install openCV we need to install some additional dependencies globally as
+```bash
+sudo apt-get install libcblas-dev
+sudo apt-get install libhdf5-dev
+sudo apt-get install libhdf5-serial-dev
+sudo apt-get install libatlas-base-dev
+sudo apt-get install libjasper-dev 
+sudo apt-get install libqtgui4 
+sudo apt-get install libqt4-test
+```
 
 4. Clone this repository on the Pi 
 ```bash
