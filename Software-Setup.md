@@ -16,22 +16,33 @@ cd Python-$version
 make -j4
 sudo make altinstall
 ```
-2. Install pipenv and tox globally using pip3.8 (or pip3 if you don't have other 3.xx python and pip versions) (use `sudo` to install them globally)
+1.b Update your aliases so that python3 will refer to python3.8
 ```bash
-sudo pip3.8 install pipenv tox
+sudo update-alternatives --install /usr/bin/python3 python /usr/local/bin/python3.8 1
 ```
 
-3. Clone this repository on the Pi 
+2. Install pipenv and tox globally using pip3 (use `sudo` to install them globally)
+```bash
+sudo pip3 install pipenv tox
+```
+
+3. As python-opencv fails to install on raspberries when using pip this dependency needs to be installed manually with
+```bash
+sudo apt install python3-opencv
+```
+
+
+4. Clone this repository on the Pi 
 ```bash
  git clone <repo https/ssh>
 ```
 
-4. Cd in the clone and create an empty virtual environment and ooen the virtualenv
+5. Cd in the clone and create an empty virtual environment and ooen the virtualenv
 ```bash
 pipenv --python 3.8
 pipenv shell
 ```
-5. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
+6. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
 ```bash
 pip install .
 ```
