@@ -17,3 +17,18 @@ make -j4
 sudo make altinstall
 ```
 2. Install pipenv and tox globally using pip3(or pip if you don't have 2.xx python and pip versions) (use sudo to install them globally)
+```bash
+sudo pip3.8 install pipenv tox
+```
+
+3. Clone this repository on the Pi
+
+4. Cd in the clone and create an empty virtual environment and ooen the virtualenv
+```bash
+pipenv --python 3.8
+pipenv shell
+```
+5. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
+```bash
+pip install .
+```
