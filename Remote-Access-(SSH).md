@@ -20,7 +20,7 @@ the automatic test suite will accomplish unit tests. To further see the real beh
 2. _(Pi)_ SSH into Pi
 3. _(Pi)_ `cd` to repo
 4. _(Pi)_ use `git pull` and other git commands to sync your repo on the Pi
-5. _(Pi)_ test funcctionality of interest
+5. _(Pi)_ test functionality of interest
 6. **_(PC)_** change functionality from advanced editor like PyCharm (not on Pi)
 7. **_(PC)_** use `git push` to sync your new changes
 8. _(Pi)_ continue from step `4.`
