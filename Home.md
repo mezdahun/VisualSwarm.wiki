@@ -6,5 +6,5 @@ For the implementation we are using Raspberry Pi with custom extended standard c
 
 # Table of Contents:
 ## Initial steps
-[Hardware Setup](Hardware_Setup)
+[Hardware Setup](Hardware-Setup)
 
