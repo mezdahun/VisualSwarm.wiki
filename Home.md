@@ -4,3 +4,7 @@ This project belongs to Bernstein Center for Computational Neuroscience Berlin a
 
 For the implementation we are using Raspberry Pi with custom extended standard camera module for wide-field vision. The swarm is made of Thymio 2 robots. The implemented algorithm is available according to [Romanczuk and Bastien (2020)](https://doi.org/10.1126/sciadv.aay0792)
 
+# Table of Contents:
+## Initial steps
+[Hardware Setup](#hardware_setup)
+
