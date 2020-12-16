@@ -6,7 +6,7 @@ For the implementation we are using Raspberry Pi with custom extended standard c
 
 # Table of Contents:
 ## 1. Initial steps
-  [1.1 Hardware Setup](Hardware-Setup)
-  [1.2 Software Setup](Software-Setup)
-  [1.3 Remote access and SSH](Remote-Access-(SSH))
+  * [1.1 Hardware Setup](Hardware-Setup)
+  * [1.2 Software Setup](Software-Setup)
+  * [1.3 Remote access and SSH](Remote-Access-(SSH))
 
