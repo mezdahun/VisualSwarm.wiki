@@ -23,4 +23,4 @@ the automatic test suite will accomplish unit tests. To further see the real beh
 5. _(Pi)_ test funcctionality of interest
 6. **_(PC)_** change functionality from advanced editor like PyCharm (not on Pi)
 7. **_(PC)_** use `git push` to sync your new changes
-8. **_(Pi)_** continue from step `4.`
+8. _(Pi)_ continue from step `4.`
