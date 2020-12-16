@@ -13,12 +13,14 @@ ssh pi@<IP of Pi>
 
 3. Provide the password for the Pi and proceed
 
-## Prefreed workflow with remote access
-1. Turn on Pi
-2. SSH into Pi
-3. `cd` to repo
-4. use `git pull` and other git commands to sync your repo on the Pi
-5. test funcctionality of interest
-6. change functionality from advanced editor like PyCharm (not on Pi)
-7. use `git push` to sync your new changes
-8. continue from step `4.`
+## Preferred workflow with remote access
+the automatic test suite will accomplish unit tests. To further see the real behaviour of the code on a Pi environment, you will need to use the following workflow.
+
+1. _(Pi)_ Turn on Pi
+2. _(Pi)_ SSH into Pi
+3. _(Pi)_ `cd` to repo
+4. _(Pi)_ use `git pull` and other git commands to sync your repo on the Pi
+5. _(Pi)_ test funcctionality of interest
+6. **_(PC)_** change functionality from advanced editor like PyCharm (not on Pi)
+7. **_(PC)_** use `git push` to sync your new changes
+8. **_(Pi)_** continue from step `4.`
