@@ -4,7 +4,7 @@ A few initializations should be made on the Pies before the software can be depl
 ```bash
 python3 --version
 ```
-1.b If you don't have python2 installed then you can use python and pip instead of python3 and `pip3` from here on.
+1.b If you don't have python2 installed then you can use python and `pip` instead of python3 and `pip3` from here on.
 
 2. Install `pipenv` and `tox` globally using `pip3` (use `sudo` to install them globally)
 ```bash
