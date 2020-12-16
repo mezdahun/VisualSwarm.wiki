@@ -4,19 +4,14 @@ A few initializations should be made on the Pies before the software can be depl
 ```bash
 python3 --version
 ```
-1.b If you don't have python2 installed then you can use python and pip instead of python3 and pip3 from here on.
+1.b If you don't have python2 installed then you can use python and pip instead of python3 and `pip3` from here on.
 
-2. Install pipenv and tox globally using pip3 (use `sudo` to install them globally)
+2. Install `pipenv` and `tox` globally using `pip3` (use `sudo` to install them globally)
 ```bash
 sudo pip3 install pipenv tox
 ```
 
-3. As python-opencv fails to install on raspberries when using pip and python 3.7+ this dependency needs to be installed manually with
-```bash
-sudo apt install python3-opencv
-```
-
-3.b As we could not use pip to install openCV we need to install some additional dependencies globally as
+3. To be able to install openCV via `pip` we need to install some additional dependencies globally as
 ```bash
 sudo apt-get install libcblas-dev
 sudo apt-get install libhdf5-dev
