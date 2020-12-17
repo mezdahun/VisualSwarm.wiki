@@ -8,8 +8,9 @@ hostname -I
 
 2. SSH from your computer
 ```bash
-ssh pi@<IP of Pi>
+ssh -Y pi@<IP of Pi>
 ```
+please note that the `-Y` flag makes graühical interfaces of openCV to be forwarded to your client.
 
 3. Provide the password for the Pi and proceed
 
