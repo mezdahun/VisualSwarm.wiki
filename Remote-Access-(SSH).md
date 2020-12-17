@@ -10,7 +10,7 @@ hostname -I
 ```bash
 ssh -Y pi@<IP of Pi>
 ```
-please note that the `-Y` flag makes graühical interfaces of openCV to be forwarded to your client.
+please note that the `-Y` flag makes graphical interfaces of openCV to be forwarded to your client.
 
 3. Provide the password for the Pi and proceed
 
