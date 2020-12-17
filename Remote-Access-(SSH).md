@@ -14,6 +14,12 @@ please note that the `-Y` flag makes graphical interfaces of openCV to be forwar
 
 3. Provide the password for the Pi and proceed
 
+4. When finished working with the Pi, turn it off with
+```bash
+sudo shutdown -h now
+```
+wait until the LED stops blinking + 5 secs, then turn off the power supply as well. 
+
 ## Preferred workflow with remote access
 the automatic test suite will accomplish unit tests. To further see the real behaviour of the code on a Pi environment, you will need to use the following workflow.
 
