@@ -35,5 +35,6 @@ pipenv shell
 
 6. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
 ```bash
-pip install .
+pip install -e .
 ```
+the flag `-e` will chain your original `.py` files in the package install, so that you do not have to install the package every time you change something in the code. After a `git pull` the changes will be applied to your code, and you can run the desired entrypoint right afterwards.
