@@ -13,6 +13,7 @@ sudo pip3 install pipenv tox
 
 3. To be able to install openCV via `pip` we need to install some additional dependencies globally as
 ```bash
+sudo apt-get update
 sudo apt-get install libcblas-dev
 sudo apt-get install libhdf5-dev
 sudo apt-get install libhdf5-serial-dev
@@ -21,6 +22,10 @@ sudo apt-get install libjasper-dev
 sudo apt-get install libqtgui4 
 sudo apt-get install libqt4-test
 ```
+3.b To be able to plot real time using pyqtgraph we need to install pyqt5 globally
+```bash
+sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+``` 
 
 4. Clone this repository on the Pi 
 ```bash
@@ -37,4 +42,4 @@ pipenv shell
 ```bash
 pip install -e .
 ```
-the flag `-e` will chain your original `.py` files in the package install, so that you do not have to install the package every time you change something in the code. After a `git pull` the changes will be applied to your code, and you can run the desired entrypoint right afterwards.
+the flag `-e` will chain your original `.py` files in the package install, so that you do not have to install the package every time you change something in the python code. After a `git pull` the changes will be applied to your code, and you can run the desired entrypoint right afterwards.
