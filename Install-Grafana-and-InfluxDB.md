@@ -77,3 +77,5 @@ show users
 
 ## Change InfluxDB password in your local env file
 For safety reasons passwords are never pushed in this repo. After pulling the repo and installing the package, but before starting the entrypoint you would like to use you will have to change the `INFLUX_PSWD` variable to the password you have set for your database when you initialized it.
+
+## Now you can go back to [this page](Software-Setup) and continue the installation process
