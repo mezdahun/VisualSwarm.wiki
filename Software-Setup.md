@@ -22,23 +22,21 @@ sudo apt-get install libjasper-dev
 sudo apt-get install libqtgui4 
 sudo apt-get install libqt4-test
 ```
-3.b To be able to plot real time using pyqtgraph we need to install pyqt5 globally
-```bash
-sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
-``` 
 
 4. Clone this repository on the Pi 
 ```bash
  git clone <repo https/ssh>
 ```
 
-5. Cd in the clone and create an empty virtual environment and open the virtualenv
+5. Install InfluxDB and Grafana according to this page
+
+6. Cd in the clone and create an empty virtual environment and open the virtualenv
 ```bash
 pipenv --python 3.7
 pipenv shell
 ```
 
-6. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
+7. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
 ```bash
 pip install -e .
 ```
