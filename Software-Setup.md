@@ -28,7 +28,7 @@ sudo apt-get install libqt4-test
  git clone <repo https/ssh>
 ```
 
-5. Install InfluxDB and Grafana according to this page
+5. Install InfluxDB and Grafana [according to this page](Install-Grafana-and-InfluxDB) then come back and continue from 6.
 
 6. Cd in the clone and create an empty virtual environment and open the virtualenv
 ```bash
