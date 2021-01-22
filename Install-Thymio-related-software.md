@@ -60,7 +60,12 @@ Thymio firmwares (on the actual robot) use a so called "aseba protocol version".
 
 4. follow [this guide](http://wiki.thymio.org/en:thymioupdate) to install the downloaded firmware hex file on your Thymio2.
 
-5. If the installation takes more than 10 seconds your upgrade is stuck (for some unknonw reason). Try turning the robot on and off (during running installation), as well as replugging it (plus any combinations of these). 
+5. If the installation takes more than 10 seconds your upgrade is stuck (for some unknonw reason). Try turning the robot on and off (during running installation), as well as replugging it (plus any combinations of these). According to Mobsya's instructions here is what you should try:
+
+> If the update is stuck at 1% and the robot works normally: the update did not happen and you can try again. Exit "Thymio Firmware Upgrader" (should leave any process "thymioupgrader"), disconnect and reconnect the robot and try again.
+> The update is blocked at x% and the robot does not work: there was a problem and the robot is in safety mode. It is in fact blocked in the "bootloader" and reset every 1 to 2 seconds. Here are two solutions:
+> Start a terminal and go to the directory where you installed ASEBA. You must use the command line program asebacmd with the following options: asebacmd -t "ser:name=Thymio" WUSB 1 "Thymio2-V10.hex", replacing the path to the .hex as required
+> Install version 1.4 Aseba and use the old "Thymio Firmware Upgrader", here is [the link for windows](https://www.thymio.org/local--files/en:wininstall/aseba-bin-1.4.0-git-b2255c6-win32.exe). Then it is just a question of timing. You have to press the upgrade button at the right time to be in the right timing with the bootloader. Just try several times and it should work.
 
 # Summary
 At the end of these steps you should have
