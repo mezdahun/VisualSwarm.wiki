@@ -30,13 +30,15 @@ sudo apt-get install libqt4-test
 
 5. Install InfluxDB and Grafana [according to this page](Install-Grafana-and-InfluxDB) then come back and continue from 6.
 
-6. Cd in the clone and create an empty virtual environment and open the virtualenv
+6. Install Aseba and Thymio firmware [according to this page](Install-Thymio-related-software) then come back and continue from 7.
+
+7. Cd in the clone and create an empty virtual environment and open the virtualenv
 ```bash
 pipenv --python 3.7
 pipenv shell
 ```
 
-7. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
+8. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
 ```bash
 pip install -e .
 ```
