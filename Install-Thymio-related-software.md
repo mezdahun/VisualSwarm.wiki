@@ -73,3 +73,5 @@ At the end of these steps you should have
 * A Raspberry Pi 4 with Raspbian 10 / Buster with Aseba v1.5.5
 
 Please check all these versions NOW before continuing. Version mismatches can cause unwanted or untested behavior of the package `VisualSwarm`
+
+## Now you can go back to [this page](Software-Setup) and continue the installation process
