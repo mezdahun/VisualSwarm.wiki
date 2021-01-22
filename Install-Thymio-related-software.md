@@ -46,3 +46,25 @@ Our final goal is to use the previously installed `aseba` package from python3. 
 ```bash
 sudo apt install libgirepository1.0-dev gcc libcairo2-dev pkg-config python3-dev gir1.2-gtk-3.0
 ```
+
+# Ensure correct Thymio2 Driver
+As per the previous sections, only Aseba v1.5.5 can be installed to PI4 with Rapsbian 10 as this is the last readily built distribution and newer versions do not build anymore on Raspbian.
+
+Thymio firmwares (on the actual robot) use a so called "aseba protocol version". If aseba (controller side, Pi4) and Thymio firmware (slave side, Thymio2) has different "aseba protocol versions", they will not work together anymore. Unfortunately this is not very well documented, but here are the steps to ensure that you can use your freshly installed Pi4 and your Thymio2 together.
+
+1. Check the firmware version of your Thymio. Start `asebastudio` and connect to your Thymio2. Now if you try to connect from your Pi with aseba v1.5.5 and you get a "Version Mismatch" error popup, you can be sure, that you will have to do the following steps. If the connection has been established, you still need to check the firmware version as the optimal firmware version is `v12`. To do so, in asebastudio click on "View>>Show Hidden Variables and Functions", then check the variable `_fwversion` on the left side. If this shows something different than 12, follow the next steps to up or downgrade your thymio to the desired version.
+
+2. Make sure that you have "Thymio Firmware Upgrader". This comes automatically with aseba versions lower than 1.6. Probably the easiest to do is to install some lower version aseba on windows so that "Thymio Firmware Upgrader" gets installed too.
+
+3. Download the firmware version 12 hex file [from here](https://github.com/Mobsya/aseba-target-thymio2/releases)
+
+4. follow [this guide](http://wiki.thymio.org/en:thymioupdate) to install the downloaded firmware hex file on your Thymio2.
+
+5. If the installation takes more than 10 seconds your upgrade is stuck (for some unknonw reason). Try turning the robot on and off (during running installation), as well as replugging it (plus any combinations of these). 
+
+# Summary
+At the end of these steps you should have
+* A thymio2 robot with firmware v12
+* A Raspberry Pi 4 with Raspbian 10 / Buster with Aseba v1.5.5
+
+Please check all these versions NOW before continuing. Version mismatches can cause unwanted or untested behavior of the package `VisualSwarm`
