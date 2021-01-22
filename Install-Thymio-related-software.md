@@ -47,6 +47,12 @@ Our final goal is to use the previously installed `aseba` package from python3. 
 sudo apt install libgirepository1.0-dev gcc libcairo2-dev pkg-config python3-dev gir1.2-gtk-3.0
 ```
 
+2. To meet the requirementsa of `dbus-python` you might also need to install:
+
+```bash
+sudo apt install libdbus-1-3 libdbus-1-dev
+```
+
 # Ensure correct Thymio2 Driver
 As per the previous sections, only Aseba v1.5.5 can be installed to PI4 with Rapsbian 10 as this is the last readily built distribution and newer versions do not build anymore on Raspbian.
 
