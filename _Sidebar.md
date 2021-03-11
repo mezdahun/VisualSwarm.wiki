@@ -5,3 +5,5 @@
      * [1.2.1 Install Grafana and InfluxDB](Install-Grafana-and-InfluxDB)
      * [1.2.2 Install Thymio related Software](Install-Thymio-related-software)
   * [1.3 Remote access and SSH](Remote-Access-(SSH))
+### 2. Theoretical background
+  * [2.1 Status v0.1.0 - Lab Rotation]()
