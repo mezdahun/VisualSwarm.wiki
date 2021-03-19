@@ -28,9 +28,10 @@ In the following section you can find important sources to set up every piece of
 
 ### Raspberry Pi
 1. To set up your pi, follow the [official step-by-step guide](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up) of Raspberry Pi
-2. a.) The installation of the camera module should happen by first sliding the stripe cable of the camera module through the corresponding slot of the Armor Case front. Only follow 2.b. afterwards.  
-2. b.) To set up the camera module and validate it with simple terminal commands, follow [this video.](https://www.youtube.com/watch?v=T8T6S5eFpqE&feature=emb_logo&ab_channel=TheRaspberryPiGuy)
-2. c.) After finishing the installation and testing of the camera, finish the installation of the Armor Case for which you can get a general idea in [this vide.](https://youtu.be/tWb03sZk4lI)
+2. 
+   * a.) The installation of the camera module should happen by first sliding the stripe cable of the camera module through the corresponding slot of the Armor Case front. Only follow 2.b. afterwards.  
+   * b.) To set up the camera module and validate it with simple terminal commands, follow [this video.](https://www.youtube.com/watch?v=T8T6S5eFpqE&feature=emb_logo&ab_channel=TheRaspberryPiGuy)
+   * c.) After finishing the installation and testing of the camera, finish the installation of the Armor Case for which you can get a general idea in [this video.](https://youtu.be/tWb03sZk4lI)
 3. To attach the 360° lense system to the camera module first extract the lense system from the encapsulating Iphone frame with e.g.: a dental drill or a precision saw.
 
 ### Thymio
