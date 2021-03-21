@@ -9,4 +9,4 @@ During the [first project (Lab Rotation @ BCCN)](https://github.com/mezdahun/Vis
 ![Architecture of project VisualSwarm (status of v0.1.0)](https://user-images.githubusercontent.com/38374698/110761848-7c56f400-8250-11eb-87fb-0997f7adacb2.png)
 
 # Project Summary [(Lab Rotation @ BCCN)](https://github.com/mezdahun/VisualSwarm/projects/1)
-Read the final summary of the first project [here](https://drive.google.com/drive/folders/1lrkbK3A0F-cSPwdxnHwmU6aHvSzEiwmt?usp=sharing)
+Read the final summary of the first project [here](https://tinyurl.com/yk6jp4uc). To access this folder you will need a password. If you don't know the password you can write me anytime to mezeydavid@gmail.com.
