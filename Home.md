@@ -8,3 +8,6 @@ For the implementation we are using Raspberry Pi with custom extended standard c
 
 To see the final results of the Lab Rotation project (status v0.1.0) please visit [2.1 Status v0.1.0 - Lab Rotation](Theoretical-Background-v0.1.0)
 
+# Contact
+
+If you have further issues, ideas, feeadback or you would like to access password protected content please write to visualswarm.scioi@gmail.com
