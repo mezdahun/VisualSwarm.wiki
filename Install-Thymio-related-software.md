@@ -42,12 +42,17 @@ sudo rm -rf aseba_install
 # Dependencies to use Aseba from python3
 Our final goal is to use the previously installed `aseba` package from python3. To do so, we need to install a few dependencies to use `pycairo` and `PyGObject` both necessary to interface python3 with `asebamedulla`. Read more about PyGObject [here](https://pygobject.readthedocs.io/en/latest/getting_started.html#ubuntu-getting-started)
 
+0. If python3.7 is not the default python3 version (i.e. you have additional python3.x version as a default) you will need to do the following so that PyGObject can build properly.
+```bash
+sudo apt-get install python3.7-dev
+```
+
 1. Install the dependencies of `pycairo` and `PyGObject`. Without this step pip will fail into install the mentioned 2 packages from `setup.py`
 ```bash
 sudo apt install libgirepository1.0-dev gcc libcairo2-dev pkg-config python3-dev gir1.2-gtk-3.0
 ```
 
-2. To meet the requirementsa of `dbus-python` you might also need to install:
+2. To meet the requirements of `dbus-python` you might also need to install:
 
 ```bash
 sudo apt install libdbus-1-3 libdbus-1-dev
