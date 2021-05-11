@@ -8,3 +8,5 @@
 ### 2. Theoretical background
   * [2.1 Status v0.1.0 - Lab Rotation](Theoretical-Background-v0.1.0)
   * [2.2 Movement Control of Agents](Movement-Control-of-Thymio-Robots)
+  * [2.3 Obstacle Avoidnace](Obstacle-Avoidance)
+
