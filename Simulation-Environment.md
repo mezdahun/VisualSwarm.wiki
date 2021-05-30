@@ -43,10 +43,10 @@ One can create a venv for WeBots according to the very nice description here whi
 * Ubuntu
 ```
   //Installing virtualenv
-  python3 -m pip install --user virtualenv
+  sudo apt-get install python3.7-venv
 
   //Create a new virtualenv for the project
-  python3 -m venv VSWRMenv
+  python3.7 -m venv VSWRMenv
 
   //Activate the environment
   source VSWRMenv/bin/activate
@@ -77,19 +77,44 @@ after activating the virtual environment we can install the package VisualSwarm 
 
 * Ubuntu and Windows
 
-Please be sure that your venv is active, otherwise you will install the package globally! Here I suppose you are in the directory that you created in the beginning in which you have the folder `VisualSwarm` that is the result of cloning the project. As the simulation and the real robot version of the package is slightly similar an additional `setup_simulation.py` script is provided. To install the simulation version, first delete the original `setup.py` in the cloned repo and rename `setup_simulation.py` to `setup.py`. After this `pip` will recognize this setup file and installs the correct simulation version instead of the other that should only be installed on Raspberry Pis.
+Please be sure that your venv is active, otherwise you will install the package globally! Here I suppose you are in the directory that you created in the beginning in which you have the folder `VisualSwarm` that is the result of cloning the project. 
 
-Use the following to then install Visualswarm:
+Currently the simulation-related changes are on a dedicated branch so first checkout to this branch with
+```
+cd VisualSwarm
+git checkout feature/webots-simulation
+```
 
-"pip install VisualSwarm"
+As the simulation and the real robot version of the package is slightly different an additional `setup_simulation.py` script is is now visible on this new branch. To install the simulation version, first delete the original `setup.py` in the cloned repo and rename `setup_simulation.py` to `setup.py`. After this `pip` will recognize this setup file and installs the correct simulation version instead of the other that should only be installed on Raspberry Pis.
+
+Now go back to the parent directory and use the following to then install Visualswarm:
+
+```
+cd ..
+python -m pip install --upgrade pip
+pip install VisualSwarm
+```
 
 If you get any dependency error during installing the package, please visit the installation page on the wiki and follow the step-by-step guide there.
 
+after installation check if VisualSwarm is installed correctly by using
+```
+ENABLE_SIMULATION=1 vswrm-health
+```
+
+for which you should get an output `INFO:visualswarm.app:VisualSwarm application OK!`
+
 ### 5. Adjust WeBots preferences
 
-Now we need to make webots able to use our created virtualenvironment in which we install VisualSwarm. To do so, open webots and go to `tools>>preferences` and set the `python command` field to the following path: `<path-to-created-virtualenv-parent-directory>/VSWRMenv/bin/python3`
+Now we need to make webots able to use our created virtualenvironment in which we install VisualSwarm. To do so, open webots and go to `tools>>preferences` and set the `python command` field to the following path: `<path-to-created-virtualenv-parent-directory>/VSWRMenv/bin/python3.7`.
+
+You can also set the `startup mode` field to `Pause` so that the simulations do not start automatically when webots open.
 
 ### 6. Start webots and run the example project
 After configuring the python command now you can open the example `.wbt` file in the cloned directory, by clicking on `File>>Open World...` in webots. Browse into the folder where you cloned Visualswarm and see the wbt file under `VisualSwarm/data/webots/VSWRM_WeBots_Project/worlds`.
 
 You should be able to run this world file after which the robots start moving according to the implemented controller.
+
+The interface code of the controller is in a python file under `VisualSwarm/data/controllers//VSWRM_WeBots_Project/worlds/VSWRM-controller`. In this folder there are also configuration json files that allows the user or any other software to start the simulations with an arbitrary sets of parameters.
+
+More information about these parameters are provided in the controller code.
