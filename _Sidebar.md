@@ -10,3 +10,5 @@
   * [2.2 Movement Control of Agents](Movement-Control-of-Thymio-Robots)
   * [2.3 Obstacle Avoidnace](Obstacle-Avoidance)
 
+### 3. Experiments (Simulation)
+  * [3.1 Simulation Environment](Simulation-Environment)
