@@ -77,7 +77,9 @@ after activating the virtual environment we can install the package VisualSwarm 
 
 * Ubuntu and Windows
 
-Please be sure that your venv is active, otherwise you will install the package globally! Here I suppose you are in the directory that you created in the beginning in which you have the folder `VisualSwarm` that is the result of cloning the project. Use the following to install Visualswarm:
+Please be sure that your venv is active, otherwise you will install the package globally! Here I suppose you are in the directory that you created in the beginning in which you have the folder `VisualSwarm` that is the result of cloning the project. As the simulation and the real robot version of the package is slightly similar an additional `setup_simulation.py` script is provided. To install the simulation version, first delete the original `setup.py` in the cloned repo and rename `setup_simulation.py` to `setup.py`. After this `pip` will recognize this setup file and installs the correct simulation version instead of the other that should only be installed on Raspberry Pis.
+
+Use the following to then install Visualswarm:
 
 "pip install VisualSwarm"
 
