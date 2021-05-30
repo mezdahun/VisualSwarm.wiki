@@ -39,7 +39,7 @@ On windows you might need to install git and git bash to be able to use git feat
 
 ### 3. Create a virtual environment
 
-One can create a venv for WeBots according to the very nice description here which I will also copy here.
+One can create a venv for WeBots according [to this very nice description](https://github.com/joangerard/webots-thesis) which I will also copy here.
 * Ubuntu
 ```
   //Installing virtualenv
@@ -85,9 +85,9 @@ cd VisualSwarm
 git checkout feature/webots-simulation
 ```
 
-As the simulation and the real robot version of the package is slightly different an additional `setup_simulation.py` script is is now visible on this new branch. To install the simulation version, first delete the original `setup.py` in the cloned repo and rename `setup_simulation.py` to `setup.py`. After this `pip` will recognize this setup file and installs the correct simulation version instead of the other that should only be installed on Raspberry Pis.
+As the simulation and the real robot version of the package is slightly different an additional `setup_simulation.py` script is is now visible on this new branch. To install the simulation version, first delete the original `setup.py` and rename `setup_simulation.py` to `setup.py`. After this step `pip` will recognize this setup file and installs the correct simulation version instead of the other one that should only be installed on Raspberry Pis.
 
-Now go back to the parent directory and use the following to then install Visualswarm:
+Now go back to the parent directory and use the following to then install Visualswarm's simulation version:
 
 ```
 cd ..
@@ -106,7 +106,7 @@ for which you should get an output `INFO:visualswarm.app:VisualSwarm application
 
 ### 5. Adjust WeBots preferences
 
-Now we need to make webots able to use our created virtualenvironment in which we install VisualSwarm. To do so, open webots and go to `tools>>preferences` and set the `python command` field to the following path: `<path-to-created-virtualenv-parent-directory>/VSWRMenv/bin/python3.7`.
+Now we need to enable webots to use our created virtualenvironment in which we installed VisualSwarm. To do so, open webots and go to `tools>>preferences` and set the `python command` field to the following path: `<absolute-path-to-created-virtualenv-parent-directory>/VSWRMenv/bin/python3.7`.
 
 You can also set the `startup mode` field to `Pause` so that the simulations do not start automatically when webots open.
 
@@ -115,6 +115,6 @@ After configuring the python command now you can open the example `.wbt` file in
 
 You should be able to run this world file after which the robots start moving according to the implemented controller.
 
-The interface code of the controller is in a python file under `VisualSwarm/data/controllers/VSWRM-controller`. In this folder there are also configuration json files that allows the user or any other software to start the simulations with an arbitrary set of parameters.
+The interface code of the controller is in a python file under `VisualSwarm/data/controllers/VSWRM-controller`. In this folder there are also configuration json files that allow the user or any other software to start the simulations with an arbitrary set of parameters.
 
 More information about these parameters are provided in the controller code and will be further described on another wiki page soon.
