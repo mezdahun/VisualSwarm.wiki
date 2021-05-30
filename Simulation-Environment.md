@@ -115,6 +115,6 @@ After configuring the python command now you can open the example `.wbt` file in
 
 You should be able to run this world file after which the robots start moving according to the implemented controller.
 
-The interface code of the controller is in a python file under `VisualSwarm/data/controllers//VSWRM_WeBots_Project/worlds/VSWRM-controller`. In this folder there are also configuration json files that allows the user or any other software to start the simulations with an arbitrary sets of parameters.
+The interface code of the controller is in a python file under `VisualSwarm/data/controllers/VSWRM-controller`. In this folder there are also configuration json files that allows the user or any other software to start the simulations with an arbitrary set of parameters.
 
-More information about these parameters are provided in the controller code.
+More information about these parameters are provided in the controller code and will be further described on another wiki page soon.
