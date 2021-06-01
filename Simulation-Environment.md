@@ -87,6 +87,12 @@ git checkout feature/webots-simulation
 
 As the simulation and the real robot version of the package is slightly different an additional `setup_simulation.py` script is is now visible on this new branch. To install the simulation version, first delete the original `setup.py` and rename `setup_simulation.py` to `setup.py`. After this step `pip` will recognize this setup file and installs the correct simulation version instead of the other one that should only be installed on Raspberry Pis.
 
+As you are about to install the package VisualSwarm on a non-Raspbian system, you need to use the following to install picamera module
+
+```
+export READTHEDOCS=True
+```
+
 Now go back to the parent directory and use the following to then install Visualswarm's simulation version:
 
 ```
@@ -95,7 +101,7 @@ python -m pip install --upgrade pip
 pip install VisualSwarm
 ```
 
-If you get any dependency error during installing the package, please visit the installation page on the wiki and follow the step-by-step guide there.
+If you get any dependency error during installing the package, please visit the installation page on the wiki and follow the step-by-step guide there to resolve these dependency problems.
 
 after installation check if VisualSwarm is installed correctly by using
 ```
