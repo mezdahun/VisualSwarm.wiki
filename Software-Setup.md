@@ -22,6 +22,10 @@ sudo apt-get install libjasper-dev
 sudo apt-get install libqtgui4 
 sudo apt-get install libqt4-test
 ```
+3.b We also need some other packages to dtach sessions from terminals and to keep our clock healthy even after long shutdown periods.
+```bash
+sudo apt-get install dtach htpdate
+```
 
 4. Clone this repository on the Pi 
 ```bash
