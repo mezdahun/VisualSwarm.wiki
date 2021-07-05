@@ -11,7 +11,7 @@ To connect the agent to the central dedicated drive instance you need admin righ
 Download credentials.json file ([from this folder](https://drive.google.com/drive/folders/1RqRngPgRqnq1QN7TzBiEE_Oybi_j-gjA?usp=sharing)) in the `VisualSwarm/visualswarm/monitoring` folder of the project (monitoring submodule). 
 * I suppose you already installed vswrm in a pipenv, hence you will have an entrypoint `vswrm-drive-auth`. 
 * Run this entrypoint. 
-* A new browser window will open. Copy and paste the link in the window to a **private window** and login to the client with `vswrm.scioi`
+* A new browser window will open. Copy and paste the link in the window to a **private window** and login to the client with `visualswarm.scioi`
 * A successful authentication will then generate a token file in the same folder as the client file is located.
 
-To save the input and the output of the robot after each successful run use the `ENABLE_CLOUD_STORAGE=1` env varaible and control the file naming with the `EXP_ID` and `ROBOT_NAME` variables. You will find the corresponding files in the Google Drive of vswrm.scioi.
+To save the input and the output of the robot after each successful run use the `ENABLE_CLOUD_STORAGE=1` env varaible and control the file naming with the `EXP_ID` and `ROBOT_NAME` variables. You will find the corresponding files in the Google Drive of visualswarm.scioi.
