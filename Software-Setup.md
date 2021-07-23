@@ -14,13 +14,7 @@ sudo pip3 install pipenv tox
 3. To be able to install openCV via `pip` we need to install some additional dependencies globally as
 ```bash
 sudo apt-get update
-sudo apt-get install libcblas-dev
-sudo apt-get install libhdf5-dev
-sudo apt-get install libhdf5-serial-dev
-sudo apt-get install libatlas-base-dev
-sudo apt-get install libjasper-dev 
-sudo apt-get install libqtgui4 
-sudo apt-get install libqt4-test
+sudo apt-get install libcblas-dev libhdf5-dev libhdf5-serial-dev libatlas-base-dev libjasper-dev libqtgui4 libqt4-test
 ```
 3.b We also need some other packages to dtach sessions from terminals and to keep our clock healthy even after long shutdown periods.
 ```bash
