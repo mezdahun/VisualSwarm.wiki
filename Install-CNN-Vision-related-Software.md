@@ -4,7 +4,7 @@ to use CNN based vision, i.e. inference based object detection against some pret
 
 to install `tflite-runtime` use the following **AFTER** you are in a pipenv shell of the project:
 ```bash
-pip install https://dl.google.com/coral/python/tflite_runtime-2.1.0.post1-cp37-cp37m-linux_armv7l.whl
+pip install https://github.com/google-coral/pycoral/releases/download/v1.0.1/tflite_runtime-2.5.0-cp37-cp37m-linux_armv7l.whl
 ``` 
 
 to install `libedgetpu`do the following:
