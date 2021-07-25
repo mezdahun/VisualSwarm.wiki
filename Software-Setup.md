@@ -1,5 +1,5 @@
 A few initializations should be made on the Pies before the software can be deployed on them.
-
+0. If you haven't done that yet, enable your camera module and SSH from `sudo raspi-config`
 1. Makes sure you have python3.7 as your default python3 in your Pi
 ```bash
 python3 --version
@@ -30,13 +30,17 @@ sudo apt-get install dtach htpdate
 
 6. Install Aseba and Thymio firmware [according to this page](Install-Thymio-related-software) then come back and continue from 7.
 
-7. Cd in the clone and create an empty virtual environment and open the virtualenv
+7. Install CNN-based vision related software according to guide on the right.
+
+8. Install and initialize Google APIs with guide on the left menu bar.
+
+9. Cd in the clone and create an empty virtual environment and open the virtualenv
 ```bash
 pipenv --python 3.7
 pipenv shell
 ```
 
-8. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
+10. Install dependencies in the virtualenv after inside and in the same folder as setup.py. This step should be always repeated when the dependencies change during the development.
 ```bash
 pip install -e .
 ```
