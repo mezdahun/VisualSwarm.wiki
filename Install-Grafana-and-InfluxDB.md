@@ -42,16 +42,15 @@ sudo systemctl unmask influxdb.service
 sudo systemctl start influxdb
 sudo systemctl enable influxdb.service
 ```
-3. Open the interactive influx tool with `influx`
-4. copy the following lines 1-by-1 in the tool but change the password to the desired password
+3. Use the following commands to initialize a home InfluxDB instance and grant priviliges to grafana. Please note that you have to replace the password to your preferred password
 ```bash
-create database home
-use home
-create user grafana with password '<passwordhere>' with all privileges
-grant all privileges on home to grafana
-show users
+influx --execute "create database home"
+influx --execute "use home"
+influx --execute "create user grafana with password '<passwordhere>' with all privileges"
+influx --execute "grant all privileges on home to grafana"
+influx --execute "show users"
 ```
-5. after the last command you will see this
+4. after the last command you will see this
 > user admin
 > ---- -----
 > grafana true
