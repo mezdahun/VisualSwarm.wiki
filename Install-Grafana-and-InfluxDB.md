@@ -16,7 +16,7 @@ sudo /bin/systemctl start grafana-server
 ```
 
 3. as we will use real time monitoring we have to change the minimal graph refresh rate in the config file of grafana.
-   1. use `nano /etc/grafana/grafana.ini` to edit the config file
+   1. use `sudo nano /etc/grafana/grafana.ini` to edit the config file
    2. use `Ctrl` + `W` to serach for the term `min_refresh_interval`
    3. change the value from `5s` to `100ms`
    4. delete the commenting `;` character from the beginning of the row
