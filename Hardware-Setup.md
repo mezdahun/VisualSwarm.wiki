@@ -17,11 +17,9 @@ The following elements are necessary to set up the Hardwares for the project:
   * _(Recommended) Case for the pi to minimize amortization_
   * _(Recommended) Heat absorbers to avoid CPU underclocking_
 * **Optics related**
-  * Kogeto dot(TM) 360 degree lense system for Iphone (should be extracted from the case)
+  * Camera module with fis heye lens attached
 * **Thymio Robot**
   * Thymio 2 educational robot
-* **Other tools**
-  * Dental drill or precision saw to deattach conical mirror from Kogeto dot(TM)
 
 ## Setting up the HW elements
 In the following section you can find important sources to set up every piece of HW correctly.
@@ -32,7 +30,6 @@ In the following section you can find important sources to set up every piece of
    * a.) The installation of the camera module should happen by first sliding the stripe cable of the camera module through the corresponding slot of the Armor Case front. Only follow 2.b. afterwards.  
    * b.) To set up the camera module and validate it with simple terminal commands, follow [this video.](https://www.youtube.com/watch?v=T8T6S5eFpqE&feature=emb_logo&ab_channel=TheRaspberryPiGuy)
    * c.) After finishing the installation and testing of the camera, finish the installation of the Armor Case for which you can get a general idea in [this video.](https://youtu.be/tWb03sZk4lI)
-3. To attach the 360° lense system to the camera module first extract the lense system from the encapsulating Iphone frame with e.g.: a dental drill or a precision saw.
 
 ### Thymio
-Lorem Ipsum...
+Follow the Thymio related software setup later.
